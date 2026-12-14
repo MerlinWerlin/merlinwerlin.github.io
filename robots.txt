@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://merlinwerlin.github.io/App-Projects/sitemap.xml
+Sitemap: https://merlinwerlin.github.io/fernandfable-plans/sitemap.xml
